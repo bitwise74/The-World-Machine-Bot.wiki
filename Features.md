@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Commands]()
+1. [Commands](https://github.com/Reishimanfr/TWM-bot/wiki/Features#commands)
 2. [Other features]()
 
 # Commands
