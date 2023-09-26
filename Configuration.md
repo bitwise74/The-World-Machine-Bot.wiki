@@ -34,8 +34,10 @@ You can find a example configuration file [here]()<br>
 | `spotify#clientSecret` | Your spotify client's secret                                           | Get one [here, too!](https://developer.spotify.com/dashboard)      |
 | `countryCode`          | The country code you want to use for filtering the artists top tracks. | See codes [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) |
 
-Variables in `#server`
+### Variables in `#server`
 | `Variable`  | Function                                      | Note                                                                        |
 |-----------|-----------------------------------------------|-----------------------------------------------------------------------------|
 | `port`    | The port on which lavalink will be running on | You probably shouldn't change this if you don't know what you're doing      |
 | `address` | The IP address lavalink will be running on    | Same as the last one, don't change that if you don't know what you're doing |
+
+### Variables in `lavalink#server`
