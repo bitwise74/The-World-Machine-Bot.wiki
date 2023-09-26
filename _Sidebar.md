@@ -12,7 +12,7 @@
 * [**Other stuff**]()
 
 ## Support
-* :link: [**Discord**]()
+* :link: [**Discord**](https://discord.gg/QGeraSWsan)
 
 ## Other
 * [**Self-hosting**]()
