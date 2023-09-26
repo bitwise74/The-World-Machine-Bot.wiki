@@ -1,4 +1,4 @@
-# Table of Contents
+# Current commands
 1. [Avatar]()
 2. [Music]()
 3. [Picture]()
