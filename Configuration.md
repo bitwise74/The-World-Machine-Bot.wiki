@@ -12,8 +12,8 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 |---	|---	|---	|---	|---	|
 | `botToken` 	| Discord bot token 	| ✅ 	| The bot can't run without one 	| [Discord Developer Portal](https://discord.dev) 	|
 | `tenorApiKey` 	| Fetches tenor gifs for the starboard 	| ✖️ 	| Recommended for the starboard to be able to fetch tenor gifs and display them 	| [Tenor Developer Dashboard](https://tenor.com/developer/dashboard) 	|
-| `steamApiKey` 	| Fetches user stats for tf2 	| ✖️ 	| The `/tf2` command **won't** work without it 	|  	|
-| `spotifyClient` 	| Used for the music player - allows playback of spotify songs 	| ✖️ 	| The `/music play` command will not work with spotify links 	|  	|
-| `spotifyClientSecret` 	| Same as the last one, used for the music player 	| 🔶 	| 🔶 -> Required if `spotifySecret` is present 	|  	|
-| `ownerId` 	| Allows usage of developer only commands 	| ✖️ 	| This is your discord ID. <br  /> You won't be able to use commands marked as `devOnly` if it's missing 	|  	|
-| `dev` 	| Enables more verbose console outputs 	| ✖️ 	| - 	|  	|
+| `steamApiKey` 	| Fetches user stats for tf2 	| ✖️ 	| The `/tf2` command **won't** work without it 	| [Steam API](https://steamcommunity.com/dev) 	|
+| `spotifyClient` 	| Used for the music player - allows playback of spotify songs 	| ✖️ 	| The `/music play` command will not work with spotify links 	| [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) 	|
+| `spotifyClientSecret` 	| Same as the last one, used for the music player 	| 🔶 	| 🔶 -> Required if `spotifySecret` is present 	| [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) 	|
+| `ownerId` 	| Allows usage of developer only commands 	| ✖️ 	| This is your discord ID. <br  /> You won't be able to use commands marked as `devOnly` if it's missing 	| [Tutorial](https://www.youtube.com/watch?v=ZPROrf4Fe3Q) 	|
+| `dev` 	| Enables more verbose console outputs 	| ✖️ 	| - 	| - 	|
