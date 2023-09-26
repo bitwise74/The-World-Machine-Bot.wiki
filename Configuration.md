@@ -27,7 +27,7 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 You can find a example configuration file [here]()<br>
 
 ### Variables in `plugins#lavasrc`
-| `Variable`      | Function                                                               | Note                                                               |
+| Variable      | Function                                                               | Note                                                               |
 |------------------------|------------------------------------------------------------------------|--------------------------------------------------------------------|
 | `sources#spotify`      | Enables or disables spotify support for the music player               | -                                                                  |
 | `spotify#clientId`     | Your spotify client ID                                                 | Get one [here](https://developer.spotify.com/dashboard)            |
@@ -35,7 +35,7 @@ You can find a example configuration file [here]()<br>
 | `countryCode`          | The country code you want to use for filtering the artists top tracks. | See codes [here](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) |
 
 ### Variables in `#server`
-| `Variable`  | Function                                      | Note                                                                        |
+| Variable  | Function                                      | Note                                                                        |
 |-----------|-----------------------------------------------|-----------------------------------------------------------------------------|
 | `port`    | The port on which lavalink will be running on | You probably shouldn't change this if you don't know what you're doing      |
 | `address` | The IP address lavalink will be running on    | Same as the last one, don't change that if you don't know what you're doing |
