@@ -41,3 +41,7 @@ You can find a example configuration file [here]()<br>
 | `address` | The IP address lavalink will be running on    | Same as the last one, don't change that if you don't know what you're doing |
 
 ### Variables in `lavalink#server`
+| Variable   | Function                                              | Note                                                                                              |
+|------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------|
+| `password` | The password to the lavalink server                   | Same as the port and address, don't change this if you don't know what you're doing               |
+| `sources`  | Video/audio sources that will be accepted by lavalink | Finally, something you can edit! You can disable any source you don't want your users to use here |
