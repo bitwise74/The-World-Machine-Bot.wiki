@@ -1,23 +1,5 @@
-## Table of Contents
+Configuration
+***
 
-- [[Home]]
-- [[Getting Started]]
-
-## Architecture
-
-- [[Authentication Flow]]
-- [[Administration]]
-...
-
-## Infrastructure
-
-- [[Cron Jobs]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
-...
-
-## Operations
-
-- [[Debugging]]
-- [[Testing]]
-...
+* Lavalink
+* Discord bot
