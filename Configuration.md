@@ -7,7 +7,7 @@ Table of Contents: Configuration
 ***
 
 ## Bot configuration
-You can find a exmple configuration file [here]()<br  />
+You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/EXAMPLE.env)<br  />
 | .env variable 	| function 	| Required? 	| Note 	|
 |---	|---	|---	|---	|
 | `botToken` 	| Discord bot token 	| ✅ 	| You can get one at the [Discord Developer Portal](https://discord.dev) 	|
