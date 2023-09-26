@@ -45,3 +45,4 @@ You can find a example configuration file [here]()<br>
 |------------|-------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 | `password` | The password to the lavalink server                   | Same as the port and address, don't change this if you don't know what you're doing               |
 | `sources`  | Video/audio sources that will be accepted by lavalink | Finally, something you can edit! You can disable any source you don't want your users to use here |
+## If you don't know what you're doing, don't touch anything else!
