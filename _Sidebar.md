@@ -11,7 +11,7 @@
 * [**Commands**](https://github.com/Reishimanfr/TWM-bot/wiki/Commands)
 * [**Other stuff**]()
 
-## Support
+## [Support](https://discord.gg/QGeraSWsan)
 * :link: [**Discord**](https://discord.gg/QGeraSWsan)
 
 ## Other
