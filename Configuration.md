@@ -1,6 +1,6 @@
 Table of Contents: Configuration
 
-1. [Bot configuration]()
+1. [Bot configuration](https://github.com/Reishimanfr/TWM-bot/wiki/Configuration#bot-configuration)
 2. [Lavalink configuration]()
 
 
