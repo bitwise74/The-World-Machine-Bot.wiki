@@ -7,7 +7,7 @@ Table of Contents: Configuration
 ***
 
 ## Bot configuration
-You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/EXAMPLE.env)<br  />
+You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/EXAMPLE.env)<br>
 | .env variable 	| function 	| Required? 	| Note 	| Where to get? 	|
 |---	|---	|---	|---	|---	|
 | `botToken` 	| Discord bot token 	| ✅ 	| The bot can't run without one 	| [Discord Developer Portal](https://discord.dev) 	|
@@ -17,3 +17,7 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 | `spotifyClientSecret` 	| Same as the last one, used for the music player 	| 🔶 	| 🔶 -> Required if `spotifySecret` is present 	| [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) 	|
 | `ownerId` 	| Allows usage of developer only commands 	| ✖️ 	| This is your discord ID. <br  /> You won't be able to use commands marked as `devOnly` if it's missing 	| [Tutorial](https://www.youtube.com/watch?v=ZPROrf4Fe3Q) 	|
 | `dev` 	| Enables more verbose console outputs 	| ✖️ 	| - 	| - 	|
+
+
+## Lavalink configuration
+You can find a example configuration file [here]()<br>
