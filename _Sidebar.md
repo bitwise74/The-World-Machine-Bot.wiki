@@ -1,5 +1,23 @@
-# Configuration
+## Table of Contents
 
-# Customization
+- [[Home]]
+- [[Getting Started]]
 
-# Common issues
+## Architecture
+
+- [[Authentication Flow]]
+- [[Administration]]
+...
+
+## Infrastructure
+
+- [[Cron Jobs]]
+- [[Deployment Procedure]]
+- [[Environment Variables]]
+...
+
+## Operations
+
+- [[Debugging]]
+- [[Testing]]
+...
