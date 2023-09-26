@@ -1,7 +1,7 @@
 # TWM wiki
 
 ## [Configuration](https://github.com/Reishimanfr/TWM-bot/wiki/Configuration)
-* [**Bot**]()
+* [**Bot**](https://github.com/Reishimanfr/TWM-bot/wiki/Configuration#bot-configuration)
 * [**Lavalink**]()
 
 ## [Customizations]
