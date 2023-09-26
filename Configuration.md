@@ -25,3 +25,13 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 
 ## Lavalink configuration
 You can find a example configuration file [here]()<br>
+
+| `plugins#lavasrc` 	| Function 	| Note 	|
+|---	|---	|---	|
+| `sources#spotify` 	| Enables or disables spotify support for the music player 	| - 	|
+| `spotify#clientId` 	| Your spotify client ID 	| Get one [here](https://developer.spotify.com/dashboard) 	|
+| `spotify#clientSecret` 	| Your spotify client's secret 	| Get one [here, too!](https://developer.spotify.com/dashboard) 	|
+| `countryCode` 	| The country code you want to use for filtering the artists top tracks. [See here](https://en.wikipedia.org/wiki/ISO_3166-1_aplha-2) 	|  	|
+|  	|  	|  	|
+|  	|  	|  	|
+|  	|  	|  	|
