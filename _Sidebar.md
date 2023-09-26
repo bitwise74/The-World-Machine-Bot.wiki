@@ -1,5 +1,0 @@
-Configuration
-***
-
-* Lavalink
-* Discord bot
