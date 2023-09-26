@@ -8,7 +8,7 @@
 * COMING SOON
 
 ## Features
-* [**Commands**]()
+* [**Commands**](https://github.com/Reishimanfr/TWM-bot/wiki/Commands)
 * [**Other stuff**]()
 
 ## Support
