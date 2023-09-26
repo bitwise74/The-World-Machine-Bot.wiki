@@ -4,8 +4,8 @@
 * [**Bot**]()
 * [**Lavalink**]()
 
-## [Customizations](https://github.com/Reishimanfr/TWM-bot/wiki/Configuration)
-* [**Bot's appearance**]()
+## [Customizations]
+* COMING SOON
 
 ## Features
 * [**Commands**]()
