@@ -9,9 +9,9 @@ Table of Contents: Configuration
 ## Bot configuration
 You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/EXAMPLE.env)<br>
 
-✅ -> The variable is **required**
-⚠️ -> The variable is optional, **but some things may not work as expected, or at all**
-✖️ -> The variable is not required and nothing will break without it
+✅ -> The variable is **required**<br>
+⚠️ -> The variable is optional, **but some things may not work as expected, or at all**<br>
+✖️ -> The variable is not required and nothing will break without it<br>
 | .env variable 	| function 	| Required? 	| Note 	| Where to get? 	|
 |---	|---	|---	|---	|---	|
 | `botToken` 	| Discord bot token 	| ✅ 	| The bot can't run without one 	| [Discord Developer Portal](https://discord.dev) 	|
