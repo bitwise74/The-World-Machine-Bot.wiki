@@ -13,3 +13,13 @@ Every command is explained in this format:
 * Parameters -> Params of the command. `()` means the param is required and `<>` means it's optional
 * Notes -> Any additional notes 
 
+# `/Avatar`
+## Description
+Used to get the avatar of a selected user
+
+## Usage
+`/avatar (user) <secret>`
+
+## Parameters
+user -> The user to get their avatar
+secret? -> Should the message be ephemeral (only you can see it)
