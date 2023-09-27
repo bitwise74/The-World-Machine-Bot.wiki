@@ -17,3 +17,4 @@ Every command is explained in this format:
 * Parameters -> Params of the command. `()` means the param is required and `<>` means it's optional
 * Notes -> Any additional notes 
 
+## [You can view all the commands more in-depth here!](Commands)
