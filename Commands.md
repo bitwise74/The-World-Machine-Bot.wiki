@@ -1,5 +1,5 @@
 # Current commands
-1. [Avatar]()
+1. [Avatar](Avatar)
 2. [Music]()
 3. [Picture]()
 4. [Ping]()
