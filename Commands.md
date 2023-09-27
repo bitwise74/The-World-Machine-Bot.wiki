@@ -1,11 +1,11 @@
 # Current commands
 1. [Avatar](Commands#Avatar)
-2. [Music]()
-3. [Picture]()
-4. [Ping]()
-5. [Say]()
-6. [Starboard]()
-7. [Tf2]()
+2. [Music](Commands#Music)
+3. [Picture](Commands#Picture)
+4. [Ping](Commands#Ping)
+5. [Say](Commands#Say)
+6. [Starboard](Commands#Starboard)
+7. [Tf2](Commands#Tf2)
 
 Every command is explained in this format:
 * Description -> Short description of what the command does
