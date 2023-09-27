@@ -37,7 +37,7 @@ Get a random picture of a selected animal.
 ## Usage
 `/picture (animal) <secret>`
 
-animal -> The animal of your choice (set list)
+animal -> The animal of your choice (set list)<br>
 secret? -> Should the message be ephemeral (only you can see it)
 
 ## Notes
