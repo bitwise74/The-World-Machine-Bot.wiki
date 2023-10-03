@@ -11,7 +11,7 @@
 6. [Starboard]()
 7. [Tf2]()
 
-Every command is explained in this format:
+Every command is explained in the following format:
 * Description -> Short description of what the command does
 * Usage -> How to use the command
 * Parameters -> Params of the command. `()` means the param is required and `<>` means it's optional
