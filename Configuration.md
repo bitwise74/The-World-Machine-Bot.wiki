@@ -14,7 +14,7 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 ✖️ -> The variable is not required and nothing will break without it<br>
 | .env variable 	| function 	| Required? 	| Note 	| Where to get? 	|
 |---	|---	|---	|---	|---	|
-| `botToken` 	| Discord bot token 	| ✅ 	| The bot can't run without one 	| [Discord Developer Portal](https://discord.dev) 	|
+| `botToken` 	| Acts as the password for the bot user 	| ✅ 	| The bot can't run without one 	| [Discord Developer Portal](https://discord.dev) 	|
 | `tenorApiKey` 	| Fetches tenor gifs for the starboard 	| ⚠️ 	| Recommended for the starboard to be able to fetch tenor gifs and display them 	| [Tenor Developer Dashboard](https://tenor.com/developer/dashboard) 	|
 | `steamApiKey` 	| Fetches user stats for tf2 	| ⚠️ 	| The `/tf2` command **won't** work without it 	| [Steam API](https://steamcommunity.com/dev) 	|
 | `spotifyClient` 	| Used for the music player - allows playback of spotify songs 	| ⚠️ 	| The `/music play` command will not work with spotify links 	| [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) 	|
