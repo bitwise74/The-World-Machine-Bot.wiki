@@ -14,6 +14,9 @@
 > [!NOTE]
 > If you need help with self-hosting or configuration you can ask for help [here]() (or alternatively DM me @[])
 
+> [!TIP]
+> While installing the dependencies using your package manager you can use the `--production` flag to skip installing the developer dependencies to save some space
+
 ### Pre-setup
 1. Install the required software
 > You can install [node.js here]() and [lavalink here]()
