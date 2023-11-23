@@ -4,13 +4,15 @@
 3. [Common errors]()
 4. [Frequently asked questions]()
 
-
 ## Prerequisites
 1. [Node.js]()
 2. A running [Lavalink]() server
 3. A [Discord bot token]()
 
 ## Guide
+
+> [!NOTE]
+> If you need help with self-hosting or configuration you can ask for help [here]() (or alternatively DM me @[])
 
 ### Pre-setup
 1. Install the required software
