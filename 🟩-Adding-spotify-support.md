@@ -4,7 +4,7 @@
 By default the music bot will only support Youtube and Soundcloud as it's sources. You can however add more sources for the bot by providing api keys for selected platforms.<br>
 This page will show you a step-by-step tutorial on how to get a spotify key and use it with the bot
 
-## Getting a spotify API key
+## Step by step tutorial
 1. Go to the [spotify developer dashboard](https://developer.spotify.com/documentation/web-api) and login to your spotify account
 > <img src="https://github.com/Reishimanfr/TWM-bot/assets/92938606/67d41cdb-9a47-4e04-a41e-3ac1de900e97" width="800">
 2. Go to your developer dashboard
