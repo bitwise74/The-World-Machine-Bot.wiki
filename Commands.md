@@ -1,80 +1,31 @@
-# Current commands
-1. [Avatar](Commands#Avatar)
-2. [Music](Commands#Music)
-3. [Picture](Commands#Picture)
-4. [Ping](Commands#Ping)
-5. [Say](Commands#Say)
-6. [Starboard](Commands#Starboard)
-7. [Tf2](Commands#Tf2)
+> [!WARNING]
+> This page will not show you how to use all the command listed, for that please use the `/help` command in the bot instead
 
-Every command is explained in this format:
-* Description -> Short description of what the command does
-* Usage -> How to use the command
-* Parameters? -> Params of the command. `()` means the param is required and `<>` means it's optional
-* Notes? -> Any additional notes 
+> [!CAUTION]
+> This page is still work in progress. Some stuff may be outdated or missing
 
 
-# `/Avatar`
-## Description
-Used to get the avatar of a selected user
+## Current commands
+| Command   | Description |
+| -------   | --------- |
+| `/avatar` | Returns the avatar of a selected user in either the .png or .gif format (if their avatar is animated) |
+| `/config` | Allows you to configure a lot of aspects of the bot, like the music player |
+| `/picture` | Sends a cute picture of a animal selected from the list |
+| `/ping` | Checks the current delay of the bot |
+| `/starboard` | Allows you to configure the [starboard]() feature |
+| `/welcome` | Re-sends the bot's welcome message in a channel or for the user only |
+<br>
 
-## Usage
-`/avatar (user) <secret>`
-
-## Parameters
-user -> The user to get their avatar<br>
-secret? -> Should the message be ephemeral (only you can see it)
-
-
-# `/Music` commands
-## Description
-Since there is a lot of music commands they have been covered [on this page]() instead of dumping them all here!
-
-# `/picture`
-## Description
-Get a random picture of a selected animal.
-
-## Usage
-`/picture (animal) <secret>`
-
-animal -> The animal of your choice (set list)<br>
-secret? -> Should the message be ephemeral (only you can see it)
-
-## Notes
-You can use the "Get another" button to as the name suggests, get another image of a selected animal without having to re-run the command!
-
-
-# `/ping`
-## Description
-Check the current gateway latency for the bot
-
-## Usage
-`/ping`
-
-
-# `/say`
-## Description
-Generate a [oneshot](https://store.steampowered.com/app/420530/OneShot/) textbox of a selected character
-
-## Usage
-`/say (text)` (You will be asked about the rest later)
-
-## Parameters
-text -> The text for the character to say (max. 150 characters)
-
-
-# `/starboard`
-## Description
-Configure all settings related to the [starboard]() here<br>
-All subcommands are covered more in-depth in the [starboard wiki page]()
-
-
-# `/tf2`
-## Description
-See tf2 stats for a user
-
-## Usage
-`/tf2 (steam-id)`
-
-## Parameters
-steam-id -> The steam ID (or profile URL) of the user
+## Music related commands
+| Command | Description | Notes |
+| ------- | ----------- | ----- |
+| `/play` | Plays a song in a channel by it's url or search query | By default supports Youtube, Soundcloud and [Spotify]() links |
+| `/pause` | Toggles player's playback (resumes if already paused and pauses if currently playing | - |
+| `/skip` | Skips the currently playing song or invokes a vote to skip the song | This feature can be configured with `/config` |
+| `/skipto` | Skips to a specified song in the queue (by it's position in the queue) | The bot will suggest songs to skip to |
+| `/disconnect` | Disconnects the bot from the channel and clears the queue | - |
+| `/loop` | Toggles looping to, in order `NONE`, `TRACK` and `QUEUE` | The now playing message has a button for this |
+| `/nowplaying` | Resends the now playing message and deletes the old one | - |
+| `/queue` | Shows the current queue | - |
+| `/seek` | Seeks to a specified timestamp (in HH:MM:SS format) or by X seconds | - |
+| `
