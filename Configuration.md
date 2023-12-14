@@ -1,8 +1,8 @@
 > [!TIP]
-> If you're having issues with configuration of the bot feel free to ask for help in the [support server]()
+> If you're having issues with configuration of the bot feel free to ask for help in the [support server]()<br>
+> You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.yml)
 
 ## Bot configuration<br>
-You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.yml)<br>
 
 | Config option | Description | Optional |
 | ------------- | ----------- | :-: |
@@ -10,6 +10,13 @@ You can find a exmple configuration file [here](https://github.com/Reishimanfr/T
 | `apiKeys#steam` | Used in the `/tf2` command to show stats of a user | ✅ |
 | `apiKeys#tenor` | Used in the [starboard]() script to display tenor gifs correctly | ✅ |
 
+## Music player configuration options
+You can find a example in the example configuration file linked above<br>
+In the values collumn, the `highlighed` one is the default value
+
+| Player option | Description | Values |
+| ------------- | ----------- | ----- |
+| `leaveAfterQueueEnd` | Toggles if the bot should leave after the queue ends | `false`/`true`
 
 ## Lavalink configuration<br>
 
