@@ -12,3 +12,4 @@
 
 ## Other
 * [**Self-hosting**]()
+* [**🟩 Adding spotify support**](https://github.com/Reishimanfr/TWM-bot/wiki/%F0%9F%9F%A9-Adding-spotify-support)
