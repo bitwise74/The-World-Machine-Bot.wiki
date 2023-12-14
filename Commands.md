@@ -28,4 +28,14 @@
 | `/nowplaying` | Resends the now playing message and deletes the old one | - |
 | `/queue` | Shows the current queue | - |
 | `/seek` | Seeks to a specified timestamp (in HH:MM:SS format) or by X seconds | - |
-| `
+| `/save` | Saves the currently playing song to DMs with the bot | - |
+| `/remove` | Removes a song (or multiple songs) from the queue | - | 
+| `/queue-history` | Displays the queue history for a session that ended | - |
+
+
+## Playlist management commands
+| Command | Description | Notes |
+| ------- | ----------- | ----- |
+| `/playlist add` | Adds a new playlist to the saves playlists via it's url | You can have up to 25 playlists saved and they are transfered between servers |
+| `/playlist load` | Loads a playlist and adds it to the music player's queue | You must be in a voice channel to use this |
+| `/playlist remove`| Removes a playlist from the saved playlists | - |
