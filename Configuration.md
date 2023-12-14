@@ -16,8 +16,17 @@ In the values collumn, the `highlighed` one is the default value
 
 | Player option | Description | Values |
 | ------------- | ----------- | ----- |
-| `leaveAfterQueueEnd` | Toggles if the bot should leave after the queue ends | `false`/`true`
+| `leaveAfterQueueEnd` | Toggles if the bot should leave after the queue ends | `false` \| true |
+| `playerTimeout` | Time after which the bot will automatically disconnect from the channel (in minutes) | a number, `10` |
+| `autocomplete` | Enables suggestions in commands that support them (like /play and /skipto) | false \| `true` |
+| `resendEmbedAfterSongEnd` | Resends the now playing message after a song ends | false \| `true` |
+| `enableSkipvote` | Enables vote to skip song | false \| `true` |
+| `skipvoteThreshold` | Sets the percentage of voice chat members required to vote "yes" for the song to be skipped | 0-100, `50` |
+| `skipvoteMemberRequirement` | Sets how many members need to be in vc for vote skips to be enabled | a number, `3` |
+
+> [!TIP]
+> You can set `playerTimeout` to `-1` to disable it<br>
+> You can set `skipvoteMemberRequirement` to `-1` to always require a vote to skip
 
 ## Lavalink configuration<br>
-
 You can find a example configuration file in the [lavalink configuration guide](https://lavalink.dev/configuration/index.html) page.
