@@ -6,7 +6,7 @@
 
 | Config option | Description | Optional |
 | ------------- | ----------- | :-: |
-| `botToken`    | This is waht the bot logins in with. That's like your login and password for it | ❌ |
+| `botToken`    | This is what the bot logs in with. That's like your login and password for it | ❌ |
 | `apiKeys#steam` | Used in the `/tf2` command to show stats of a user | ✅ |
 | `apiKeys#tenor` | Used in the [starboard]() script to display tenor gifs correctly | ✅ |
 
