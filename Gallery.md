@@ -4,7 +4,7 @@
 
 | <img src="https://github.com/Reishimanfr/Reishimanfr/blob/main/twm/SkipVoting.png"></img> | <img src="https://github.com/Reishimanfr/Reishimanfr/blob/main/twm/PlaySuggestions.png" width="420"></img> |
 | :-: | :-: |
-| `/play suggestions` | `Vote skipping` |
+| `Vote skipping` | `/play suggestions` |
 
 ### Gifs of the bot being used
 
