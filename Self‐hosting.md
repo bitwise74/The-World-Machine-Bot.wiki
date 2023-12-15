@@ -7,3 +7,7 @@ Table of contents: Self-hosting
 
 
 ## Dependencies
+This bot relies on a bunch of stuff to work. Here's a list of all required things to install:
+
+| Dependency | Why? | Optional |
+| ---------- | ---- | :------: |
