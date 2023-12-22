@@ -1,6 +1,6 @@
 > [!TIP]
 > If you're having issues with configuration of the bot feel free to ask for help in the [support server]()<br>
-> You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.yml)
+> You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.example.yml)
 
 ## Bot configuration<br>
 
