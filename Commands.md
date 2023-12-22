@@ -19,7 +19,7 @@
 ## Music related commands
 | Command | Description | Notes |
 | ------- | ----------- | ----- |
-| `/play` | Plays a song in a channel by it's url or search query | By default supports Youtube, Soundcloud and [Spotify]() links |
+| `/play` | Plays a song in a channel by it's url or search query | By default supports Youtube and Soundcloud links.<br>[How to add spotify support](https://github.com/Reishimanfr/TWM-bot/wiki/%F0%9F%9F%A9-Adding-spotify-support) |
 | `/pause` | Toggles player's playback (resumes if already paused and pauses if currently playing | - |
 | `/skip` | Skips the currently playing song or invokes a vote to skip the song | This feature can be configured with `/config` |
 | `/skipto` | Skips to a specified song in the queue (by it's position in the queue) | The bot will suggest songs to skip to |
