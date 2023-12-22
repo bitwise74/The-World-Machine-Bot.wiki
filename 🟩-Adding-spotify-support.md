@@ -1,5 +1,5 @@
 > [!CAUTION]
-> You need a spotify premium account to get a API key from [here](https://developer.spotify.com/documentation/web-api)!
+> This requires you to have a spotify premium account!
 
 By default the music bot will only support Youtube and Soundcloud as it's sources. You can however add more sources for the bot by providing api keys for selected platforms.<br>
 This page will show you a step-by-step tutorial on how to get a spotify key and use it with the bot
