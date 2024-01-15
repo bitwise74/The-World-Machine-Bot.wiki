@@ -9,10 +9,10 @@
 | Command   | Description |
 | -------   | --------- |
 | `/avatar` | Returns the avatar of a selected user in either the .png or .gif format (if their avatar is animated) |
-| `/config` | Allows you to configure a lot of aspects of the bot, like the music player |
+| `/player-config` | Allows you to configure the music player to your liking |
+| `/starboard-config` | Allows you to configure the [starboard]() feature |
 | `/picture` | Sends a cute picture of a animal selected from the list |
 | `/ping` | Checks the current delay of the bot |
-| `/starboard` | Allows you to configure the [starboard]() feature |
 | `/welcome` | Re-sends the bot's welcome message in a channel or for the user only |
 <br>
 
@@ -27,10 +27,12 @@
 | `/loop` | Toggles looping to, in order `NONE`, `TRACK` and `QUEUE` | The now playing message has a button for this |
 | `/nowplaying` | Resends the now playing message and deletes the old one | - |
 | `/queue` | Shows the current queue | - |
+| `/shuffle` | Shuffles the queue | - |
 | `/seek` | Seeks to a specified timestamp (in HH:MM:SS format) or by X seconds | - |
 | `/save` | Saves the currently playing song to DMs with the bot | - |
 | `/remove` | Removes a song (or multiple songs) from the queue | - | 
 | `/queue-history` | Displays the queue history for a session that ended | - |
+
 
 
 ## Playlist management commands
