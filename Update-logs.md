@@ -15,5 +15,5 @@
 * This also includes a lot of command having help pages added if they were missing any.
 
 🔺 -> The `/queue` command and button no longer return the "This interaction has failed" error.<br>
-⚠️ -> The `/playlist` command (and subcommands) have been **disabled** until their code gets reworked as it's currently very buggy.
+⚠️ -> The `/playlist` command (and subcommands) have been **disabled** until their code gets reworked as it's currently very buggy.<br>
 ⚠️ -> The `/queue-history` command was also disabled for the same reason as `/playlist`.
