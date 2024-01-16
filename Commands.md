@@ -31,11 +31,15 @@
 | `/seek` | Seeks to a specified timestamp (in HH:MM:SS format) or by X seconds | - |
 | `/save` | Saves the currently playing song to DMs with the bot | - |
 | `/remove` | Removes a song (or multiple songs) from the queue | - | 
-| `/queue-history` | Displays the queue history for a session that ended | - |
+| `/queue-history` | Displays the queue history for a session that ended | ⚠️ Currently disabled! |
 
 
 
 ## Playlist management commands
+
+> [!CAUTION]
+> These commands are currently disabled. They will be re-enabled once they're fixed.
+
 | Command | Description | Notes |
 | ------- | ----------- | ----- |
 | `/playlist add` | Adds a new playlist to the saves playlists via it's url | You can have up to 25 playlists saved and they are transfered between servers |
