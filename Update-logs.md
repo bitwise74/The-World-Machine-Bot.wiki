@@ -6,14 +6,15 @@
 | :---: | ------- |
 | 🔵    | New feature |
 | 🟢    | Feature improvement |
+| ❌    | Feature Removal | 
 | 🔴    | Bugfix |
 | 🔺    | Major bugfix |
 | ⚠️    | Important note |
 
 # v1.5 (to be released ;)<br>
-🟢 -> The `/help` command's code has been rewritten to be more verbose, performant and modular.
-* This also includes a lot of command having help pages added if they were missing any.
+* 🟢 -> The `/help` command's code has been rewritten to be more verbose, performant and modular. This also includes a lot of command having help pages added if they were missing any.
+* 🔺 -> Fixed permission checking for both the bot and user that uses a command.
+* 🔺 -> The `/queue` command and button no longer return the "This interaction has failed" error.
+* ⚠️ -> The `/playlist` and `/queue-history` commands have been **disabled** until their code gets reworked as they're currently very buggy.
+* ❌ -> Removed the `/stats` command
 
-🔺 -> The `/queue` command and button no longer return the "This interaction has failed" error.<br>
-⚠️ -> The `/playlist` command (and subcommands) have been **disabled** until their code gets reworked as it's currently very buggy.<br>
-⚠️ -> The `/queue-history` command was also disabled for the same reason as `/playlist`.
