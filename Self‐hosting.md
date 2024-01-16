@@ -1,13 +1,21 @@
 Table of contents: Self-hosting 
-1. [Dependencies]()
-2. [Tutorial]()
+1. [Dependencies](#dependencies)
+2. [Step-by-step tutorial]()
 3. [Video tutorial]()
-4. [Common errors]()
+4. [Common issues]()
 5. [Useful resources]()
 
 
 ## Dependencies
-This bot relies on a bunch of stuff to work. Here's a list of all required things to install:
+This bot relies on a bunch of stuff to work. Here's a list of all required (and optional) things to install:
 
 | Dependency | Why? | Optional |
 | ---------- | ---- | :------: |
+| **[Lavalink server]()** | This is required for the bot to be able to play music from different sources | ❌ |
+| **[NodeJS]()** | Required to run the typescript code | ❌ |
+| **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ✅ |
+
+
+## Step-by-step tutorial
+### Install the required stuff
+- Lavalink: Go [here]() and download the `.jar` file 
