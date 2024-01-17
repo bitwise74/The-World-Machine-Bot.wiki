@@ -18,4 +18,11 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 
 ## Step-by-step tutorial
 ### Install the required stuff
-- Lavalink: Go [here]() and download the `.jar` file 
+1. Lavalink: 
+
+> [!CAUTION]
+> You __must__ use version 3.x.x of lavalink!
+
+- If you don't have it yet install [Java JDK 17](https://www.azul.com/downloads/?package=jdk#zulu)
+- Go [here](https://github.com/lavalink-devs/Lavalink) and download the lavalink `.jar` file 
+- Make sure lavalink works by running it with the `java -jar path_to_lavalink.jar` command
