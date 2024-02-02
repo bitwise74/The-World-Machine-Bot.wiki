@@ -12,7 +12,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 | Dependency | Why? | Optional |
 | ---------- | ---- | :------: |
 | **[Lavalink server]()** | This is required for the bot to be able to play music from different sources | ❌ |
-| **[NodeJS]()** | Required to run the typescript code | ❌ |
+| **[NodeJS](https://nodejs.org/en)** | Required to run the typescript code | ❌ |
 | **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ✅ |
 
 
@@ -23,6 +23,23 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 > [!CAUTION]
 > You __must__ use version 3.x.x of lavalink!
 
-- If you don't have it yet install [Java JDK 17](https://www.azul.com/downloads/?package=jdk#zulu)
-- Go [here](https://github.com/lavalink-devs/Lavalink) and download the lavalink `.jar` file 
+- If you don't have it yet install [Java JDK 17](https://www.azul.com/downloads/?package=jdk#zulu), then check if java installed successfully by opening a terminal window and typing in `java --version`
+- Go to the [lavalink repository](https://github.com/lavalink-devs/Lavalink) and download the lavalink `.jar` file 
 - Make sure lavalink works by running it with the `java -jar path_to_lavalink.jar` command
+
+> [!WARNING]
+> The lavalink server must be running in the background while the bot is online!<br>Due to how [poru]() works if the bot disconnects from lavalink it WILL crash after a couple of attempts to reconnect.
+
+2. Node JS
+> This one's easier to setup than lavalink.<br>
+- Go to the [Node JS download page](https://nodejs.org/en) and install the LTS version (preferably 18.x)
+- To test if node installed correctly open a new terminal window and input the `node --version` command
+
+
+3. Get a discord bot token
+- Go to the [discord developer portal](https://discord.com/developers/docs/intro) and create a new application
+- Create a new bot for your application and copy the token
+- Paste in the bot token into the `config.yml` file
+
+### Deploy (/) commands
+After you're done with installing all the requirements open a new terminal in the project's root and run the `<npm> run deploy` command which will register global (/) commands for the bot.
