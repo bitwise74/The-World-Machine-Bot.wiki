@@ -31,7 +31,6 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 > The lavalink server must be running in the background while the bot is online!<br>Due to how [poru]() works if the bot disconnects from lavalink it WILL crash after a couple of attempts to reconnect.
 
 2. Node JS
-> This one's easier to setup than lavalink.<br>
 - Go to the [Node JS download page](https://nodejs.org/en) and install the LTS version (preferably 18.x)
 - To test if node installed correctly open a new terminal window and input the `node --version` command
 
@@ -42,4 +41,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 - Paste in the bot token into the `config.yml` file
 
 ### Deploy (/) commands
-After you're done with installing all the requirements open a new terminal in the project's root and run the `<npm> run deploy` command which will register global (/) commands for the bot.
+After you're done with installing all the requirements open terminal in the project's root folder and run the `npm run deploy` command which will register global (/) commands for the bot.
+
+> [!WARNING]
+> If you change the `enable autocomplete` option for (/) commands you HAVE to run the deployment command for changes to take effect!
