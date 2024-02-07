@@ -15,6 +15,6 @@
 * 🟢 -> The `/help` command's code has been rewritten to be more verbose, performant and modular. This also includes a lot of command having help pages added if they were missing any.
 * 🔺 -> Fixed permission checking for both the bot and user that uses a command.
 * 🔺 -> The `/queue` command and button no longer return the "This interaction has failed" error.
-* ⚠️ -> The `/playlist` and `/queue-history` commands have been **disabled** until their code gets reworked as they're currently very buggy.
+* ⚠️ -> The `/queue-history` command has been **disabled** until it's code gets reworked.
 * ❌ -> Removed the `/stats` command
 
