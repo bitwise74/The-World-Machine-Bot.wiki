@@ -25,7 +25,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 > The lavalink server must be running in the background while the bot is online!<br>Due to how [poru]() works if the bot disconnects from lavalink it WILL crash after a couple of attempts to reconnect.
 
 - If you don't have it yet install [Java JDK 17](https://www.azul.com/downloads/?package=jdk#zulu), then check if java installed successfully by opening a terminal window and typing in `java --version`
-- Go to the [lavalink repository](https://github.com/lavalink-devs/Lavalink) and download the lavalink `.jar` file 
+- Go to the [lavalink repository](https://github.com/lavalink-devs/Lavalink/releases/tag/3.7.10) and download the lavalink `.jar` file 
 - Make sure lavalink works by running it with the `java -jar path_to_lavalink.jar` command
 
 # 2. Install Node JS
@@ -46,7 +46,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 
 # 5. Configure the project
 - Go to the `config.yml` file and fill it out with the required stuff. To see what's required check **[this page](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Configuration)**
-- Go to the `src/config.ts` file and **[define a lavalink node]()** inside the `poruNodes` array.
+- Go to the `src/config.ts` file and **[define a lavalink node](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Defining-lavalink-nodes)** inside the `poruNodes` array.
 
 # 6. Deploy (/) commands and start the project
 > [!WARNING]
