@@ -11,5 +11,5 @@
 * :link: [**Discord**](https://discord.gg/QGeraSWsan)
 
 ## Other
-* [**Self-hosting**]()
-* [**🟩 Adding spotify support**](https://github.com/Reishimanfr/TWM-bot/wiki/%F0%9F%9F%A9-Adding-spotify-support)
+* [**Self-hosting**](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Self%E2%80%90hosting)
+* [**Adding spotify support**](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Adding-spotify-support)
