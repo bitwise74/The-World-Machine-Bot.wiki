@@ -13,7 +13,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 | ---------- | ---- | :------: |
 | **[Lavalink server]()** | This is required for the bot to be able to play music from different sources | ❌ |
 | **[NodeJS](https://nodejs.org/en)** | Required to run the typescript code | ❌ |
-| **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ✅ |
+| **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ❌, soon to be optional |
 
 
 ## Step-by-step tutorial
