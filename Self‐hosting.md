@@ -35,6 +35,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 # 3. Get a discord bot token
 - Go to the [discord developer portal](https://discord.com/developers/docs/intro) and create a new application
 - Create a new bot for your application and copy the token
+- Rename the `config.example.yml` file to `config.yml` instead
 - Paste in the bot token into the `config.yml` file
 
 # 4. Clone the project and install dependencies
