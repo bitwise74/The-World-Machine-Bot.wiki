@@ -6,5 +6,5 @@ The world machine is a open-source bot written in typescript. It's designed with
 * **Enhanced Audio Experience**: Utilizing Lavalink, The World Machine ensures unparalleled audio quality during music playback in voice channels.
 
 ### Getting Started:
-* **[Available Features]()**: Check the extensive array of features and functions offered by The World Machine.
-* **[Guild to self-hosting]()**: Interested in hosting your own instance? Follow this comprehensive guide to set up and configure your bot instance easily.
+* **[Available Features](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Features)**: Check the extensive array of features and functions offered by The World Machine.
+* **[Guide to self-hosting](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Self%E2%80%90hosting)**: Interested in hosting your own instance? Follow this comprehensive guide to set up and configure your bot instance easily.
