@@ -1,6 +1,6 @@
 > [!TIP]
-> If you're having issues with configuration of the bot feel free to ask for help in the [support server]()<br>
-> You can find a exmple configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.example.yml)
+> If you're having issues with the configuration of the bot feel free to ask for help in the [support server]()<br>
+> You can find an example configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.example.yml)
 
 ## Bot configuration<br>
 
@@ -11,8 +11,8 @@
 | `apiKeys#tenor` | Used in the [starboard]() script to display tenor gifs correctly | ✅ |
 
 ## Music player configuration options
-You can find a example in the example configuration file linked above<br>
-In the values collumn, the `highlighed` one is the default value
+You can find an example in the example configuration file linked above<br>
+In the values column, the `highlighted` one is the default value
 
 | Player option | Description | Values |
 | ------------- | ----------- | ----- |
@@ -29,4 +29,4 @@ In the values collumn, the `highlighed` one is the default value
 > You can set `skipvoteMemberRequirement` to `-1` to always require a vote to skip
 
 ## Lavalink configuration<br>
-You can find a example configuration file in the [lavalink configuration guide](https://lavalink.dev/configuration/index.html) page.
+You can find an example configuration file in the [lavalink configuration guide](https://lavalink.dev/configuration/index.html) page.
