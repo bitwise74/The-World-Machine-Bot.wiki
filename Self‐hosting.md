@@ -47,7 +47,7 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 
 # 5. Configure the project
 > [!WARNING]
-> You must set the `playerUpdate` option to `1s`! Exaplanation available [here](todo)
+> You must set the `playerUpdate` option in `application.yml` to `1s`! Explanation available [here](todo)
 - Copy the example `application.yml` file from the **[lavalink's](https://lavalink.dev/configuration/index.html)** website and place it in the project's root folder (the same one where you can find `package.json`. Change the `password` for the lavalink server.
 - Go to the `config.yml` file and fill it out with the required stuff. To see what's required check **[this page](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Configuration)**
 - Go to the `src/config.ts` file and **[define a lavalink node](https://github.com/Reishimanfr/The-World-Machine-Bot/wiki/Defining-lavalink-nodes)** inside the `poruNodes` array.
