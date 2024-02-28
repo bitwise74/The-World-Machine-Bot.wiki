@@ -13,8 +13,10 @@ This bot relies on a bunch of stuff to work. Here's a list of all required (and 
 | ---------- | ---- | :------: |
 | **[Lavalink server]()** | This is required for the bot to be able to play music from different sources | ❌ |
 | **[NodeJS](https://nodejs.org/en)** | Required to run the typescript code | ❌ |
-| **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ❌, soon to be optional |
+| **[Postgres database]()** | This is only required if you want the bot to store statistics (like sessions count) | ❌ |
 
+> [!TIP]
+> If you don't have a Postgres database or just don't want to use one, you can set the `database` key inside of `config.yml` to `sqlite` to use a local sqlite3 database instead! 
 
 ## Step-by-step tutorial
 # 1. Download Lavalink: 
