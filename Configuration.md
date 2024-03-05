@@ -3,12 +3,18 @@
 > You can find an example configuration file [here](https://github.com/Reishimanfr/TWM-bot/blob/main/config.example.yml)
 
 ## Bot configuration<br>
-
-| Config option | Description | Optional |
+`Highlighted` values are the default
+| Config option | Description | Value |
 | ------------- | ----------- | :-: |
-| `botToken`    | This is what the bot logs in with. That's like your login and password for it | ❌ |
-| `apiKeys#steam` | Used in the `/tf2` command to show stats of a user | ✅ |
-| `apiKeys#tenor` | Used in the [starboard]() script to display tenor gifs correctly | ✅ |
+| `botToken`    | This is what the bot logs in with. That's like your login and password for it | `Any string` |
+| `apiKeys#steam` | Used in the `/tf2` command to show stats of a user | `Any string` |
+| `apiKeys#tenor` | Used in the [starboard]() script to display tenor gifs correctly | `Any string` |
+| `database` | Sets which database the bot should use (`postgres` or `sqlite`). Postrgres is recommended since it's faster than sqlite, but sqlite is easier to setup if you don't want to set up a database server. Both will work just fine. | postgres/`sqlite` |
+| `logLevel` | Limits the amount of logger messages being sent to stdout. | trace, debug, `info`, warn, error, fatal | 
+| `autostartLavalink` | Sets if lavalink should be started alongside the bot (You must place the lavalink.jar file in the project's root folder) | true/`false` |
+| `pipeLavalinkStdout` | Sets if lavalink's stdout should be piped to twm's stdout. Ignored if `autostartLavalink` is set to `false` | true/`false` |
+| `errorWebhookUrl` | Sets the URL of a channel webhook that will send uncaught errors so they can be fixed easily. If set to `null` this will be disabled | Any string/`null`
+
 
 ## Music player configuration options
 You can find an example in the example configuration file linked above<br>
