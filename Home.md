@@ -1,3 +1,7 @@
+> [!CAUTION]
+> The wiki has been moved [here](https://takiten.notion.site/The-world-machine-wiki-b1e1d47b6a7c496abc3ba563d0f140e1?pvs=4). This page won't be updated anymore!
+
+# This is probably not the wiki page you're looking for. Please refer to the [new](https://takiten.notion.site/The-world-machine-wiki-b1e1d47b6a7c496abc3ba563d0f140e1?pvs=4) wiki 
 The world machine is an open-source bot written in typescript. It's designed with ease of use in mind with lots of quality-of-life features to enhance your music-listening experience on discord.<br>
 
 ### Key features:
